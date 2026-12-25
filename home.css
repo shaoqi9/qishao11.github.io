@@ -97,10 +97,9 @@ a:not([href]), a:not([href]):hover { color: var(--brand); text-decoration: none;
 
 /* Section headings */
 h2 {
-  margin: 36px 0 14px;
-  padding: 0 0 8px;
+  margin: 36px 0 12px;
+  padding: 0;
   line-height: 1.2;
-  border-bottom: 1px solid var(--line);
   font-family: var(--bold);
   font-size: 22px;
   font-weight: 600;
