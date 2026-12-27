@@ -24,7 +24,7 @@
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="home.css?v=20261225a">
+  <link rel="stylesheet" href="home.css?v=20261227a">
 </head>
 
 <body>
@@ -89,13 +89,13 @@
     <section id="news">
       <h2>News</h2>
       <ul class="news" id="news-list">
-        <li><span class="date">Dec 2026</span><span>Wild3A has been accepted by the <em>IEEE Internet of Things Journal</em> (IoTJ).</span></li>
+        <li><span class="date">Dec 2026</span><span><a href="#wild3a">Wild3A</a> has been accepted by the <em>IEEE Internet of Things Journal</em> (IoTJ).</span></li>
         <li><span class="date">Dec 2026</span><span>We are organizing the <a href="https://omnibot-ws.github.io">OmniBot</a> workshop on multisensory robot learning at CVPR 2027.</span></li>
-        <li><span class="date">Dec 2026</span><span>The <a href="https://viewpack.github.io">project page</a> and <a href="https://github.com/viewpack/ViewPack">code</a> of ViewPack are available.</span></li>
-        <li><span class="date">Dec 2026</span><span>The project page of <a href="https://ambioverpass.github.io">AmbiOverpass</a> is available.</span></li>
-        <li><span class="date">Dec 2026</span><span>SkyColla has been accepted by the <em>AAAI Conference on Artificial Intelligence</em> (AAAI 2027).</span></li>
-        <li><span class="date">Nov 2026</span><span>Preprints of <a href="https://arxiv.org/abs/2611.34480">ProManO</a>, <a href="https://arxiv.org/abs/2611.22244">PhyVGGT</a>, <a href="https://arxiv.org/abs/2611.22235">CoSphere-SLAM</a>, and <a href="https://arxiv.org/abs/2611.25417">MIR-Depth</a> are available on arXiv.</span></li>
-        <li><span class="date">Oct 2026</span><span>MAGS-SLAM has been accepted by <em>IEEE Transactions on Automation Science and Engineering</em> (T-ASE).</span></li>
+        <li><span class="date">Dec 2026</span><span>The project page and code of <a href="#viewpack">ViewPack</a> are available.</span></li>
+        <li><span class="date">Dec 2026</span><span>The project page of <a href="#ambioverpass">AmbiOverpass</a> is available.</span></li>
+        <li><span class="date">Dec 2026</span><span><a href="#skycolla">SkyColla</a> has been accepted by the <em>AAAI Conference on Artificial Intelligence</em> (AAAI 2027).</span></li>
+        <li><span class="date">Nov 2026</span><span>Preprints of <a href="#promano">ProManO</a>, <a href="#phyvggt">PhyVGGT</a>, <a href="#cosphere-slam">CoSphere-SLAM</a>, and <a href="#mir-depth">MIR-Depth</a> are available on arXiv.</span></li>
+        <li><span class="date">Oct 2026</span><span><a href="#mags-slam">MAGS-SLAM</a> has been accepted by <em>IEEE Transactions on Automation Science and Engineering</em> (T-ASE).</span></li>
         <li><span class="date">Aug 2025</span><span>Joined the School of Computer Science and Informatics, University of Liverpool, as a joint Ph.D. student.</span></li>
         <li><span class="date">Aug 2023</span><span>One paper was accepted by the <em>IEEE International Conference on Mechatronics and Automation</em> (ICMA).</span></li>
       </ul>
@@ -105,7 +105,7 @@
     <section id="publications">
       <h2>Selected Publications</h2>
 
-      <div class="pub">
+      <div class="pub" id="skycolla">
         <img src="images/skycolla-pipeline.jpg" alt="SkyColla pipeline: local agent reconstruction, cross-agent association, and pose-scale alignment of monocular UAV streams" data-zoom>
         <div>
           <p class="title">SkyColla: Online Collaborative 3D Reconstruction from Monocular UAV Streams</p>
@@ -115,7 +115,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="wild3a">
         <img src="images/wild3a-pipeline.jpg" alt="Wild3A and Wild3A-Light pipeline: coarse estimation with 3D foundation models and optical flow, Bayesian MAP confidence refinement, and Gaussian splatting with edge distillation" data-zoom>
         <div>
           <p class="title">Bayesian-optimized 3D Gaussian Splatting with Arbitrary Dynamic Video Input</p>
@@ -125,7 +125,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="ambioverpass">
         <img src="images/ambioverpass-teaser.jpg" alt="AmbiOverpass executes all readings of an ambiguous OpenStreetMap request and asks clarifying questions over result classes" data-zoom>
         <div>
           <p class="title">AmbiOverpass: Execution-Aware Ambiguity Topology and Shapley-Guided Planning for Text-to-OverpassQL Generation</p>
@@ -136,7 +136,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="viewpack">
         <img src="images/viewpack-method.jpg" alt="ViewPack slices each Python constraint, repairs the plan, and rechecks only the partitions that an edit changes" data-zoom>
         <div>
           <p class="title">ViewPack: Robust Execution of Package Queries with Imperative UDF Constraints</p>
@@ -147,7 +147,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="phyvggt">
         <img src="images/phyvggt-teaser.jpg" alt="PhyVGGT reconstructs movable parts and joints from a monocular video" data-zoom>
         <div>
           <p class="title">PhyVGGT: Feed-Forward Articulated Object Reconstruction from Monocular Videos</p>
@@ -158,7 +158,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="cosphere-slam">
         <img src="images/cosphere-slam-teaser.jpg" alt="CoSphere-SLAM aligns panoramic agents into one 3D Gaussian map" data-zoom>
         <div>
           <p class="title">CoSphere-SLAM: Multi-Agent Panoramic Gaussian Splatting SLAM with Spherical Loop Closure</p>
@@ -169,7 +169,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="mir-depth">
         <img src="images/mir-depth-teaser.jpg" alt="MIR-Depth completes the depth of a transparent cup for robotic grasping" data-zoom>
         <div>
           <p class="title">MIR-Depth: Multi-Range Refinement for Single-View RGB-D Depth Completion of Transparent Objects</p>
@@ -180,7 +180,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="promano">
         <img src="images/promano-pipeline.jpg" alt="ProManO pipeline: visual-inertial anchors, submap-level probabilistic optimization, and global intrinsics-consistent optimization" data-zoom>
         <div>
           <p class="title">ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors</p>
@@ -191,7 +191,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="drmc-slam">
         <img src="images/drmc-slam-pipeline.jpg" alt="DRMC-SLAM pipeline" data-zoom>
         <div>
           <p class="title">DRMC-SLAM: Dynamic-Robust Multi-Camera SLAM via Multi-View Geometric Consistency</p>
@@ -202,7 +202,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="como3r-slam">
         <img src="images/como3r-slam-teaser.jpg" alt="CoMo3R-SLAM outdoor multi-agent reconstruction" data-zoom>
         <div>
           <p class="title">CoMo3R-SLAM: Collaborative Monocular Dense SLAM with Learned 3D Reconstruction Priors for Outdoor Multi-Agent Systems</p>
@@ -213,7 +213,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" id="mags-slam">
         <img src="images/mags-slam-teaser.png" alt="MAGS-SLAM overview" data-zoom>
         <div>
           <p class="title">MAGS-SLAM: Monocular Multi-Agent Gaussian Splatting SLAM for Geometrically and Photometrically Consistent Reconstruction</p>
