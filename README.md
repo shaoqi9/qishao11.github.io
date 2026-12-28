@@ -1,23 +1,23 @@
 ## Deploy
 
-GitHub Pages auto-publishes `main` to https://qishao11.github.io after every push.
+GitHub Pages publishes `main` to https://qishao.cc about one minute after every push.
 
-## Customize
+## Files
 
-- `index.html` — edit homepage content here: profile, links, News, and Representative Academic Work
-- `about.html` — edit Education, Research Experience, Honors, and Academic Service
-- `publications.html` — edit selected publications and patents
-- `stylesheet.css` — edit visual style here: layout, spacing, colors, mobile behavior
-- `styles.css` — optional small overrides, loaded after `stylesheet.css`
-- `images/Personal.jpg` — your photo
-- `cv.pdf` — drop your CV here
+- `index.html` — the whole site: header, Biography, Education, News, Selected Publications, Projects, Industry Experience, Selected Honors, Academic Service
+- `home.css` — the only stylesheet; when it changes, bump the `home.css?v=` query in `index.html` so browsers fetch the new file
+- `images/` — profile photo (`Personal.jpg`) and one cover image per paper
+- `fonts/` — Source Serif 4 (roman and italic) with its license
+- `about.html`, `publications.html`, `projects.html` — redirects from old addresses to sections of `index.html`
+- `sitemap.xml`, `robots.txt` — for search engines
 
-To replace the profile image, drop a JPG at `images/Personal.jpg` and git push.
+## Adding a paper
+
+1. Put the cover image in `images/`, about 1600–2200 px wide.
+2. Copy an existing `<div class="pub" id="...">` block in `index.html` and give it its own `id`, such as `mags-slam`.
+3. In News, link the paper name to that id (`<a href="#mags-slam">MAGS-SLAM</a>`); arXiv, code and project links go in the entry's own links line.
+4. When a paper is accepted, add it to the `application/ld+json` block in the `<head>` of `index.html`.
 
 ## Fonts
 
-This site uses HarmonyOS Sans Fonts. The files under `fonts/` are unmodified
-copies redistributed under the HarmonyOS Sans Fonts License Agreement, kept at
-`fonts/HarmonyOS-Sans-LICENSE.txt`. The license forbids modifying the fonts, so
-they are served as the original TTFs — do not subset them or convert them to
-WOFF2.
+The site uses Source Serif 4 under the SIL Open Font License, kept at `fonts/Source-Serif-4-OFL.txt`.
